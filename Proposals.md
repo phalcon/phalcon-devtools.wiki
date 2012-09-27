@@ -1,7 +1,20 @@
 Directory structure
 ===================
 
-Right now Devtools became a bundle of different scripts. We have bash completion, we have shell scripts, we have resources etc. 
+Right now Devtools became a bundle of different scripts. We have bash completion, we have shell scripts, we have resources etc. An organized directory structure have to be created, e.g.
+
+```
++
+|-bin
+|-src
+|-resources
+|-tests
+```
+`.` directory holds README, LICENSE, package.xml, phpunit.xml and composer.json
+`bin` directory holds all executables provided with the bundle
+`src` holds the code necessary to run devtools
+`resources` everything else, bash completion, twitter bootstrat, project templates etc.
+`tests` for tests
 
 Missing Commands
 ================
