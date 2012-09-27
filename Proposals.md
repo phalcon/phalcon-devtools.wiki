@@ -10,11 +10,11 @@ Right now Devtools became a bundle of different scripts. We have bash completion
 |-resources
 |-tests
 ```
-`.` directory holds README, LICENSE, package.xml, phpunit.xml and composer.json
-`bin` directory holds all executables provided with the bundle
-`src` holds the code necessary to run devtools
-`resources` everything else, bash completion, twitter bootstrat, project templates etc.
-`tests` for tests
+`.` directory holds README, LICENSE, package.xml, phpunit.xml and composer.json<br>
+`bin` directory holds all executables provided with the bundle<br>
+`src` holds the code necessary to run devtools<br>
+`resources` everything else, bash completion, twitter bootstrat, project templates etc.<br>
+`tests` for tests<br>
 
 Missing Commands
 ================
