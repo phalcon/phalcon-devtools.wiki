@@ -1,6 +1,6 @@
 # How to [install Phalcon](https://www.javatpoint.com/phalcon-installation) WAMP/MAMP/LAMP/XAMP ?
 
-![Install Phalcon | Phalcon Installation](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAPxAAAAJGRlMTZkOWQ5LTQ0ZTUtNGYwMy05OTkwLTdkYzNhN2U4MTJhOQ.jpg)
+![Install Phalcon | Phalcon Installation](https://www.thirdandgrove.com/sites/default/files/inline-images/phalcon-php-framework.jpg)
 
 We need to install WAMP/MAMP/LAMP/XAMP according to your operating system. Below the installation is based on WAMP (Windows Apache MySQL PHP).
 
