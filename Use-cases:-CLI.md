@@ -16,3 +16,20 @@ All related commands that are executable inside CLI.
 | `phalcon webtools` | `phalcon create-webtools` | Trigger creation/deletion of WEB Tools files inside project
 | `phalcon serve` | `phalcon server` | Enable Built-in PHP Web-server
 | `phalcon console` | `phalcon shell`<br/>`phalcon psysh` | Enter to interactive shell for executing PHP code
+
+## Full use case template
+
+| # | Step | Expected Results | Additional notes |
+|----|------|------------------|------------------|
+| 1   | `phalcon info` | Output OS/PHP versions | |
+| 2   | `phalcon commands` | Output list of available commands | |
+| 3   | `phalcon controller` | Output information with Help, Usage, Arguments and Options | |
+| 3.1 | `phalcon controller help` | Output information with Help, Usage, Arguments and Options | |
+| 3.2 | `phalcon controller [name] [directory]` | TODO | |
+| 3.3 | `phalcon controller --name=[name]` | TODO | |
+| 3.4 | `phalcon controller --namespace=[namespace]` | TODO | |
+| 3.5 | `phalcon controller --directory=[directory]` | TODO | |
+| 3.6 | `phalcon controller --output=[output-directory]` | TODO | |
+| 3.7 | `phalcon controller --base-class=[base-class]` | TODO | |
+| 3.8 | `phalcon controller --force` | Rewrite controller file class | |
+| 3.9 | `phalcon controller --help` | Output information with Help, Usage, Arguments and Options | |
