@@ -33,3 +33,13 @@ All related commands that are executable inside CLI.
 | 3.7 | `phalcon controller --base-class=[base-class]` | TODO | |
 | 3.8 | `phalcon controller --force` | Rewrite controller file class | |
 | 3.9 | `phalcon controller --help` | Output information with Help, Usage, Arguments and Options | |
+| 4   | `phalcon module` | TODO | | 
+| 4.1 | `phalcon module [name]` | TODO | |
+| 4.2 | `phalcon module --name=[name]` | TODO | |
+| 4.3 | `phalcon module --namespace=[namespace]` | TODO | |
+| 4.4 | `phalcon module --output=[dir]` | TODO | |
+| 4.5 | `phalcon module --config-type=[type]` | TODO | |
+| 4.6 | `phalcon module --template-path=[path]` | TODO | |
+| 4.7 | `phalcon module --help` | TODO | |
+ 
+ 
