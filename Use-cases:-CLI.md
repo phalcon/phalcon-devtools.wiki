@@ -1,5 +1,3 @@
-# Use cases: Command-line interface
-
 All related commands that are executable inside CLI.
 
 ## Summary of current available commands
