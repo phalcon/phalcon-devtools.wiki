@@ -1,2 +1,0 @@
-* _Sidebar
-* _Sidebar
